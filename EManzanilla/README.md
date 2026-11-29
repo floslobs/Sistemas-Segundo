@@ -1,135 +1,192 @@
 🌼 Manzanilla | Sistema de Gestión de Empleados
 
-<div align="center">"C#" (https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-"Windows Forms" (https://img.shields.io/badge/Windows_Forms-Desktop_App-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-"SQL Server" (https://img.shields.io/badge/SQL_Server-Base_de_datos-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-"Visual Studio" (https://img.shields.io/badge/Visual_Studio-IDE-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-
-</div>🌱 Sobre el proyecto
-
-Manzanilla es una aplicación de escritorio desarrollada para facilitar la administración de empleados y el seguimiento de sus horas de trabajo y pagos.
-
-El sistema permite registrar y mantener los datos de los empleados, consultar su información, gestionar su estado de actividad y realizar operaciones relacionadas con las horas trabajadas y las liquidaciones.
-
-El proyecto fue desarrollado en C# utilizando Windows Forms, con persistencia de datos mediante SQL Server. Su organización separa las responsabilidades de la interfaz, el acceso a datos y la lógica del sistema.
+"C#" (https://img.shields.io/badge/C%23-Programación%20Orientada%20a%20Objetos-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+".NET" (https://img.shields.io/badge/.NET-Windows%20Forms-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+"SQL Server" (https://img.shields.io/badge/SQL%20Server-Bases%20de%20Datos-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+"Visual Studio" (https://img.shields.io/badge/Visual%20Studio-IDE-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 ---
 
-🖥️ Interfaz de la aplicación
+👩‍💻 Sobre el proyecto
 
-1. Pantalla de inicio
+Manzanilla es una aplicación de escritorio desarrollada para facilitar la administración de empleados, el registro de horas trabajadas y la gestión de pagos.
 
-Al iniciar Manzanilla se presenta una pantalla de bienvenida con la identidad visual del sistema y dos opciones:
+El sistema permite mantener organizada la información del personal, consultar sus datos, gestionar su estado de actividad y realizar operaciones relacionadas con las horas de trabajo y las liquidaciones.
 
-- ENTRAR: permite acceder al módulo principal de gestión.
-- SALIR: cierra la aplicación.
+Fue desarrollado en C# utilizando Windows Forms, con conexión a SQL Server para almacenar y administrar la información.
 
-<div align="center">"Pantalla de inicio de Manzanilla" (./imagenes/pantalla-inicio.png)
+Este proyecto forma parte de los trabajos realizados durante el segundo año de la carrera de Analista en Sistemas y representa una aplicación práctica de los conocimientos adquiridos en programación orientada a objetos, bases de datos y arquitectura por capas.
 
-</div>2. Pantalla principal: Empleados
+---
 
-Al presionar ENTRAR, se abre el módulo de Empleados. Desde esta pantalla se puede consultar el listado y trabajar con los datos de cada persona.
+🖥️ Interfaz gráfica
 
-Entre los datos que contempla el formulario se encuentran fecha, nombre y apellido, DNI, teléfono, estado activo y precio por hora.
+01. Pantalla de inicio
 
-<div align="center">"Pantalla de gestión de empleados" (./imagenes/pantalla-empleados.png)
+Al ejecutar Manzanilla se presenta una pantalla de bienvenida que permite ingresar al sistema o salir de la aplicación.
 
-</div>---
+El diseño busca ofrecer un acceso sencillo y claro a las funcionalidades principales.
 
-⚙️ Funcionalidades
+"Pantalla de inicio de Manzanilla" (./imagenes/pantalla-inicio.png)
+
+02. Pantalla principal: Gestión de empleados
+
+Al presionar el botón ENTRAR, se accede al módulo de gestión de empleados.
+
+Desde esta interfaz se puede visualizar y administrar la información del personal, incluyendo datos personales, contacto, estado y precio por hora.
+
+"Pantalla de gestión de empleados" (./imagenes/pantalla-empleados.png)
+
+---
+
+⚙️ Funcionalidades del sistema
 
 Gestión de empleados
 
-- Visualización y búsqueda de empleados.
-- Alta de nuevos registros.
-- Edición de datos existentes.
+- Alta de nuevos empleados.
+- Consulta y visualización de registros.
+- Modificación de información.
 - Eliminación de registros.
 - Identificación de empleados activos e inactivos.
 
-Horas de trabajo
+Registro de horas trabajadas
 
-- Registro y carga de horas trabajadas.
-- Gestión de horarios de ingreso y salida.
-- Consideración de horas de descanso.
-- Registro de situaciones como feriados o domingos.
+- Carga y administración de horas de trabajo.
+- Registro de horarios de ingreso y salida.
+- Consideración de descansos.
+- Tratamiento de situaciones especiales, como domingos y feriados.
 
-Pagos
+Gestión de pagos
 
-- Acceso al módulo de pagos.
-- Cálculo de importes a partir de las horas y el precio por hora.
+- Cálculo de importes según las horas trabajadas.
+- Consideración del precio por hora.
 - Consulta de información relacionada con las liquidaciones.
 
-Historial y resumen
+Historial y consultas
 
-- Consulta del historial de empleados inactivos.
-- Visualización de resúmenes de información.
-- Acceso a los distintos módulos desde la pantalla de gestión.
+- Consulta de empleados inactivos.
+- Acceso a información histórica.
+- Organización de los datos para facilitar su consulta.
 
 ---
 
-🧱 Organización del proyecto
+🧱 Arquitectura del proyecto
 
-El proyecto está organizado en capas para separar las responsabilidades:
+Una de las características importantes de Manzanilla es su organización mediante una arquitectura por capas, que permite separar las responsabilidades y mantener el código organizado.
 
-Capa / carpeta| Responsabilidad
-"FE"| Formularios e interfaz gráfica.
-"BE"| Clases y entidades que representan los datos.
-"DAL"| Acceso a datos y comunicación con la base de datos.
-"Val"| Validaciones de datos de entrada.
-"Recursos"| Imágenes y recursos visuales.
+Capa| Descripción
+FE| Front End. Contiene los formularios y la interfaz gráfica con la que interactúa el usuario.
+BE| Business Entity / lógica del negocio. Contiene las entidades y operaciones relacionadas con el sistema.
+DAL| Data Access Layer. Se encarga del acceso y la comunicación con la base de datos.
+Val| Validaciones de datos y controles de información ingresada.
 
-Esta organización permite mantener separado el código de la interfaz, las entidades y las operaciones de persistencia.
+Esta separación facilita el mantenimiento, la reutilización del código y la organización de las distintas funcionalidades.
+
+---
+
+🚀 Conceptos aplicados
+
+Durante el desarrollo del proyecto se pusieron en práctica diferentes conocimientos:
+
+- Programación orientada a objetos.
+- Creación y utilización de clases y objetos.
+- Encapsulamiento y propiedades.
+- Desarrollo de interfaces gráficas con Windows Forms.
+- Manejo de eventos y controles.
+- Conexión entre C# y SQL Server.
+- Operaciones CRUD (Crear, Leer, Actualizar y Eliminar).
+- Consultas SQL.
+- Validaciones de datos.
+- Manejo de excepciones.
+- Arquitectura por capas.
+- Separación de responsabilidades.
+- Organización y mantenimiento de proyectos.
 
 ---
 
 🛠️ Tecnologías y herramientas
 
-<div align="center">"C#" (https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+"C#" (https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
 ".NET" (https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-"Windows Forms" (https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-"SQL Server" (https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-"Visual Studio" (https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+"Windows Forms" (https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+"SQL Server" (https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+"Visual Studio" (https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 "Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 "GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-</div>---
+Herramientas utilizadas:
 
-▶️ Cómo ejecutar el proyecto
-
-1. Descargar o clonar el repositorio.
-2. Abrir la solución "EManzanilla.sln" con Visual Studio.
-3. Verificar la configuración de conexión a SQL Server en "App.config".
-4. Comprobar que la base de datos esté creada y que la cadena de conexión apunte a la instancia correspondiente.
-5. Restaurar los paquetes NuGet si Visual Studio lo solicita.
-6. Compilar y ejecutar el proyecto.
-
-«Importante: para ejecutar correctamente la aplicación es necesario contar con una instancia de SQL Server disponible y configurar la conexión a la base de datos.»
+- C#.
+- .NET.
+- Windows Forms.
+- SQL Server.
+- ADO.NET.
+- Visual Studio.
+- SQL Server Management Studio (SSMS).
+- Git y GitHub.
 
 ---
 
-📚 Aprendizajes y conceptos aplicados
+📂 Estructura del proyecto
 
-Durante el desarrollo de Manzanilla se pusieron en práctica conceptos de:
+EManzanilla/
+│
+├── README.md
+│
+├── imagenes/
+│   ├── pantalla-inicio.png
+│   └── pantalla-empleados.png
+│
+└── EManzanilla/
+    ├── BE/                 # Entidades y lógica del negocio
+    ├── DAL/                # Acceso a datos
+    ├── FE/                 # Formularios e interfaz gráfica
+    ├── Val/                # Validaciones
+    └── EManzanilla.sln     # Solución del proyecto
 
-- Programación orientada a objetos con C#.
-- Desarrollo de interfaces gráficas con Windows Forms.
-- Separación de responsabilidades mediante capas.
-- Acceso y persistencia de datos con SQL Server.
-- Operaciones de alta, consulta, modificación y eliminación de registros.
-- Validación de datos.
-- Organización de formularios y navegación entre módulos.
-- Gestión de horas trabajadas y cálculos relacionados con pagos.
+---
+
+▶️ Cómo ejecutar el proyecto
+
+Para ejecutar Manzanilla es necesario contar con un entorno compatible con aplicaciones de escritorio .NET.
+
+1. Descargar o clonar el repositorio.
+2. Abrir el archivo de solución ".sln" con Visual Studio.
+3. Configurar la conexión a SQL Server.
+4. Verificar que la base de datos esté disponible.
+5. Restaurar los paquetes NuGet necesarios.
+6. Compilar y ejecutar la aplicación.
+
+Requisitos:
+
+- Sistema operativo Windows.
+- Visual Studio.
+- SDK de .NET compatible con el proyecto.
+- SQL Server.
+- SQL Server Management Studio (para administrar la base de datos).
+
+---
+
+📚 Aprendizajes obtenidos
+
+El desarrollo de Manzanilla me permitió integrar diferentes conocimientos adquiridos durante la carrera y aplicarlos en una aplicación de escritorio.
+
+Trabajar con formularios, clases, bases de datos y arquitectura por capas me ayudó a comprender cómo se relacionan las distintas partes de un sistema y cómo organizar un proyecto de mayor complejidad.
+
+También pude trabajar con funcionalidades que representan necesidades concretas de administración, como el control de empleados, las horas trabajadas y los pagos.
 
 ---
 
 💡 Reflexión final
 
-Manzanilla fue una oportunidad para integrar distintos conocimientos de programación en una aplicación de escritorio con una finalidad concreta: organizar información de empleados y facilitar tareas de gestión.
+Manzanilla representa uno de los proyectos en los que pude llevar la programación orientada a objetos a una aplicación más completa y funcional.
 
-El proyecto permitió trabajar no solo en la interfaz gráfica, sino también en la lógica de negocio, la conexión con la base de datos y la organización del código en diferentes capas.
+A través de su desarrollo pude integrar C#, Windows Forms y SQL Server, trabajar con distintas capas y comprender la importancia de separar responsabilidades dentro de un sistema.
 
-<div align="center">🌼 De los formularios a una solución de gestión.
+Más allá del resultado, fue una experiencia que me permitió seguir fortaleciendo mis habilidades como Analista en Sistemas y acercarme al desarrollo de soluciones tecnológicas aplicadas a situaciones reales.
 
-Analizar, desarrollar, probar y seguir aprendiendo.
+<div align="center">🌼 De los conceptos de programación a una aplicación de gestión.
+
+Analizar, diseñar, desarrollar y seguir creciendo.
 
 </div>
