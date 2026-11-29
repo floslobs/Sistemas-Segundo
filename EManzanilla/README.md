@@ -1,9 +1,9 @@
 🌼 Manzanilla | Sistema de Gestión de Empleados
 
 <div align="center">"C#" (https://img.shields.io/badge/C%23-.NET-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-"Windows Forms" (https://img.shields.io/badge/Windows%20Forms-Desktop%20App-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-"SQL Server" (https://img.shields.io/badge/SQL%20Server-Base%20de%20datos-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-"Visual Studio" (https://img.shields.io/badge/Visual%20Studio-IDE-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+"Windows Forms" (https://img.shields.io/badge/Windows_Forms-Desktop_App-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+"SQL Server" (https://img.shields.io/badge/SQL_Server-Base_de_datos-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+"Visual Studio" (https://img.shields.io/badge/Visual_Studio-IDE-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 </div>🌱 Sobre el proyecto
 
@@ -24,17 +24,17 @@ Al iniciar Manzanilla se presenta una pantalla de bienvenida con la identidad vi
 - ENTRAR: permite acceder al módulo principal de gestión.
 - SALIR: cierra la aplicación.
 
-"Pantalla de inicio de Manzanilla" (imagenes/pantalla-inicio.png)
+<div align="center">"Pantalla de inicio de Manzanilla" (./imagenes/pantalla-inicio.png)
 
-2. Pantalla principal: Empleados
+</div>2. Pantalla principal: Empleados
 
 Al presionar ENTRAR, se abre el módulo de Empleados. Desde esta pantalla se puede consultar el listado y trabajar con los datos de cada persona.
 
-Entre los datos que contempla el formulario se encuentran la fecha, nombre y apellido, DNI, teléfono, estado activo y precio por hora.
+Entre los datos que contempla el formulario se encuentran fecha, nombre y apellido, DNI, teléfono, estado activo y precio por hora.
 
-"Pantalla de gestión de empleados" (imagenes/pantalla-empleados.png)
+<div align="center">"Pantalla de gestión de empleados" (./imagenes/pantalla-empleados.png)
 
----
+</div>---
 
 ⚙️ Funcionalidades
 
@@ -72,11 +72,11 @@ Historial y resumen
 El proyecto está organizado en capas para separar las responsabilidades:
 
 Capa / carpeta| Responsabilidad
-"FE"| Formularios e interfaz gráfica de la aplicación.
-"BE"| Clases y entidades que representan los datos del sistema.
+"FE"| Formularios e interfaz gráfica.
+"BE"| Clases y entidades que representan los datos.
 "DAL"| Acceso a datos y comunicación con la base de datos.
 "Val"| Validaciones de datos de entrada.
-"Recursos"| Imágenes y recursos visuales utilizados por la aplicación.
+"Recursos"| Imágenes y recursos visuales.
 
 Esta organización permite mantener separado el código de la interfaz, las entidades y las operaciones de persistencia.
 
@@ -84,11 +84,11 @@ Esta organización permite mantener separado el código de la interfaz, las enti
 
 🛠️ Tecnologías y herramientas
 
-<div align="center">"CSharp" (https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+<div align="center">"C#" (https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 ".NET" (https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-"Windows Forms" (https://img.shields.io/badge/Windows%20Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-"SQL Server" (https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-"Visual Studio" (https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+"Windows Forms" (https://img.shields.io/badge/Windows_Forms-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+"SQL Server" (https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+"Visual Studio" (https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 "Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 "GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -98,12 +98,12 @@ Esta organización permite mantener separado el código de la interfaz, las enti
 
 1. Descargar o clonar el repositorio.
 2. Abrir la solución "EManzanilla.sln" con Visual Studio.
-3. Verificar la configuración de conexión a SQL Server en "App.config" y ajustarla al entorno local.
+3. Verificar la configuración de conexión a SQL Server en "App.config".
 4. Comprobar que la base de datos esté creada y que la cadena de conexión apunte a la instancia correspondiente.
 5. Restaurar los paquetes NuGet si Visual Studio lo solicita.
 6. Compilar y ejecutar el proyecto.
 
-«Importante: la aplicación utiliza SQL Server. Para ejecutarla correctamente es necesario contar con una instancia disponible y configurar la conexión a la base de datos.»
+«Importante: para ejecutar correctamente la aplicación es necesario contar con una instancia de SQL Server disponible y configurar la conexión a la base de datos.»
 
 ---
 
